@@ -18,9 +18,7 @@ import {
 } from './wheel-core.js';
 import { createScene as createFeedScene } from './scenes/feed.js';
 
-const ready = typeof dy !== 'undefined' && typeof dy.deferFeedReady === 'function'
-  ? dy.deferFeedReady()
-  : function () {};
+const ready = dy.deferFeedReady();
 
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d');
